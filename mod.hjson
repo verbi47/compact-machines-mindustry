@@ -1,0 +1,8 @@
+displayName: "Compact Machines"
+name: "compact-machines"
+author: "verbi47"
+main: "cf.CompactMachinesMod"
+description: "Добавляет пространственные кубы с изолированными комнатами и универсальными портами для компактных заводов. Навайбкожено на энтузиазме с помощью Gemini Hydrogen, вдохновляясь сборкой для Minecraft «Compact Claustrophobia»."
+version: "1.0"
+minGameVersion: 160
+java: true
